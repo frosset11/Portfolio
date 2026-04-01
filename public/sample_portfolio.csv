@@ -1,0 +1,17 @@
+Ticker,Name,Sector,Asset Class,Quantity,Price,Cost Basis
+AAPL,Apple Inc,Technology,Equity,150,185.50,142.00
+MSFT,Microsoft Corp,Technology,Equity,100,420.30,310.00
+GOOGL,Alphabet Inc,Technology,Equity,50,175.80,120.50
+AMZN,Amazon.com Inc,Consumer Discretionary,Equity,80,185.60,145.00
+NVDA,NVIDIA Corp,Technology,Equity,200,880.00,450.00
+JPM,JPMorgan Chase,Financials,Equity,120,198.50,155.00
+JNJ,Johnson & Johnson,Healthcare,Equity,90,156.20,165.00
+V,Visa Inc,Financials,Equity,70,280.40,230.00
+PG,Procter & Gamble,Consumer Staples,Equity,85,165.30,140.00
+UNH,UnitedHealth Group,Healthcare,Equity,40,520.10,480.00
+MA,Mastercard Inc,Financials,Equity,55,460.20,380.00
+HD,Home Depot,Consumer Discretionary,Equity,60,365.00,310.00
+XOM,Exxon Mobil,Energy,Equity,100,105.80,85.00
+PFE,Pfizer Inc,Healthcare,Equity,200,27.50,42.00
+BND,Vanguard Total Bond ETF,Fixed Income,Bond,300,72.50,75.00
+GLD,SPDR Gold Shares,Commodities,Commodity,50,190.00,175.00
